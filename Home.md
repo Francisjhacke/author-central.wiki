@@ -3,9 +3,13 @@
 ## Getting Started
 
 npm install -g yarn
+
 npm install -g nodemon
+
 npm install -g concurrently
+
 npm install -g typescript
+
 npm install -g react
 
 yarn     // Install Packages
