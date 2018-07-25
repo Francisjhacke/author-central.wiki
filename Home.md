@@ -18,5 +18,6 @@ cd ./client
 npm install
 
 cd .. (root of project)
+
 yarn dev // Start the dev server and frontend concurrently
 
